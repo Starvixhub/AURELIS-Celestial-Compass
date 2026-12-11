@@ -225,7 +225,7 @@ The project can also be deployed using GitHub Pages.
 
 This project is distributed under the MIT License.
 
-See the `LICENSE` file in the repository for details.
+See [`LICENSE`](https://github.com/Starvixhub/AURELIS-Celestial-Compass/blob/main/LICENSE) for details.
 
 ---
 
