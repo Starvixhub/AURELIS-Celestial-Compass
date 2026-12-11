@@ -217,8 +217,9 @@ The project can also be deployed using GitHub Pages.
 
 ## 🌐 Live Demo
 
-- 🎨 **CodePen:** https://codepen.io/editor/sinarezaei/pen/01a129c9-a590-7588-bfd7-3f14a9401918
-- 🌐 **GitHub Pages:** https://starvixhub.github.io/AURELIS-Celestial-Compass/
+- [🌐 GitHub Pages](https://starvixhub.github.io/AURELIS-Celestial-Compass/)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a129c9-a590-7588-bfd7-3f14a9401918)
+```DIL0
 
 ## 📄 License
 
