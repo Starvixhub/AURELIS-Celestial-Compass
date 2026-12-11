@@ -219,16 +219,13 @@ The project can also be deployed using GitHub Pages.
 
 - [🌐 GitHub Pages](https://starvixhub.github.io/AURELIS-Celestial-Compass/)
 - [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a129c9-a590-7588-bfd7-3f14a9401918)
-```
+
 
 ## 📄 License
 
 This project is intended to be distributed under the MIT License.
 
 See [`LICENSE`](https://github.com/Starvixhub/AURELIS-Celestial-Compass/blob/main/LICENSE) for details.
-
-
----
 
 ## Design & Development
 
