@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#090705" />
+<title>AURELIS — Interactive Celestial Instrument</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<main class="shell">
+<header><div><div class="kicker">CELESTIAL NAVIGATION / 01</div><div class="brand">AURELIS</div><div class="sub">AN INTERACTIVE CELESTIAL INSTRUMENT</div></div><div class="hint">MOVE · EXPLORE<br>CLICK · LOCK OBJECT<br>SCROLL · ZOOM FIELD</div></header>
+<section class="instrument" id="instrument" aria-label="Interactive celestial compass">
+  <div class="rim"><div class="engrave" id="engrave"></div></div>
+  <div class="face" id="face">
+    <canvas id="sky"></canvas><div class="orbits"></div><div class="cross"></div><div class="cross v"></div>
+    <div class="beam" id="beam"></div><div class="needle" id="needle"></div><div class="hub"></div><div class="glass"></div>
+    <div class="object" data-name="LYRA" style="left:69%;top:26%"></div>
+    <div class="object" data-name="ORION" style="left:26%;top:38%"></div>
+    <div class="object planet" data-name="JUPITER" style="left:76%;top:65%"></div>
+    <div class="object moon" data-name="MOON" style="left:29%;top:72%"></div>
+  </div>
+</section>
+<section class="readout">
+  <div class="cell"><div class="label">BEARING</div><div class="value" id="bearing">000°</div></div>
+  <div class="cell"><div class="label">DIRECTION</div><div class="value" id="direction">NORTH</div></div>
+  <div class="cell"><div class="label">OBJECT</div><div class="value" id="object">FIELD</div></div>
+  <div class="cell"><div class="label">MODE</div><div class="value" id="mode">FREE</div></div>
+</section>
+<div class="controls"><div class="buttons"><button class="btn" id="gridBtn">Grid</button><button class="btn" id="resetBtn">Reset</button><button class="btn" id="lockBtn">Lock</button></div><div class="status" id="status">CELESTIAL FIELD READY · MOVE POINTER OVER THE INSTRUMENT</div></div>
+
+<footer class="realm-footer">
+    <div class="footer-project">
+        <span class="footer-name">AURELIS</span>
+        <span>© 2026 · ALL RIGHTS RESERVED</span>
+    </div>
+
+    <div class="footer-credit">
+        DESIGNED &amp; DEVELOPED BY
+        <span class="footer-author">SINA REZAEI</span>
+    </div>
+
+    <div class="footer-brands">
+        <a href="https://starvixdev.github.io/" target="_blank" rel="noopener noreferrer">
+            STARVIXDEV
+        </a>
+        <span class="footer-divider">✦</span>
+        <a href="https://starvixhub.github.io/" target="_blank" rel="noopener noreferrer">
+            STARVIXHUB
+        </a>
+    </div>
+</footer>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
